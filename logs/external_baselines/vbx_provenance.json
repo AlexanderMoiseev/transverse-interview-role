@@ -1,0 +1,122 @@
+{
+  "repository": "https://github.com/BUTSpeechFIT/VBx",
+  "commit": "7dfa3fab81c36b144cde9647fc80d96c0261a772",
+  "commit_date": "2023-02-23",
+  "files": [
+    {
+      "path": "README.md",
+      "git_blob_sha1": "e59e9630472b95e8a9363961006e0fcb53fe0b0e",
+      "sha256": "8662e46cd27a9bbde4581d6fe0c737ab040f7f0136623b09c6fd66d44f54cec0",
+      "bytes": 5688
+    },
+    {
+      "path": "VBx/VBx.py",
+      "git_blob_sha1": "22ce4e0b0f580229229ca447cc8c7cbf5940e08a",
+      "sha256": "a75045a5ecca0a05fcdcb29e09047b03ad520474a63fb5085f55c4b5b756558b",
+      "bytes": 8193
+    },
+    {
+      "path": "VBx/__init__.py",
+      "git_blob_sha1": "b3721bc9743651ad648a71be9469b9ec78be5c15",
+      "sha256": "249714b9c2336a04c013368719284076ff96aa77643db47e3f77c3a858975dd5",
+      "bytes": 149
+    },
+    {
+      "path": "VBx/diarization_lib.py",
+      "git_blob_sha1": "b1e51a66c9742530cd802d4bf5a32684770bebe1",
+      "sha256": "fdf23669c94f00623acc66354d0ea406ddd65a8fd9da0362a14f5d9f4aa3a7e3",
+      "bytes": 9407
+    },
+    {
+      "path": "VBx/features.py",
+      "git_blob_sha1": "58f5165f163bfa7c5991e75ff56246fb80c09b90",
+      "sha256": "bcde1575eb4190edc4a0fb384f87a9065bf6cf8350547ef6dbdd475033a3adc7",
+      "bytes": 6591
+    },
+    {
+      "path": "VBx/kaldi_utils.py",
+      "git_blob_sha1": "ea4b43121e538008aae25469a18f2d551f99447b",
+      "sha256": "3b12bb4eea1b0e936ad82b495454d518cf9c8cacf1a65b0eafec4636745e4885",
+      "bytes": 5017
+    },
+    {
+      "path": "VBx/models/ResNet101_16kHz/nnet/final.onnx",
+      "git_blob_sha1": "cbe49ac7fc5e13848f8940b76fa1b38fcf4a0f8b",
+      "sha256": "f550bf3d7766478a0684b8f564184db81c3346a7c99a61051f033b42b8f08373",
+      "bytes": 60669003
+    },
+    {
+      "path": "VBx/models/ResNet101_16kHz/nnet/raw_81.pth.zip.partaa",
+      "git_blob_sha1": "57e38b51502ca060aa86b6f07654c2eec797498f",
+      "sha256": "e54ac26a33c4549f1870505787754e66c1dd0b2192bc4ed78456706f54b96304",
+      "bytes": 26214400
+    },
+    {
+      "path": "VBx/models/ResNet101_16kHz/nnet/raw_81.pth.zip.partab",
+      "git_blob_sha1": "35f0fb4d52b1aeaf3fded1bcabef353060c5b7a2",
+      "sha256": "516502a5a0aa09ffd1bb485a983c300cdef5731f46bc1a4d0c68b137f2002c75",
+      "bytes": 26214400
+    },
+    {
+      "path": "VBx/models/ResNet101_16kHz/nnet/raw_81.pth.zip.partac",
+      "git_blob_sha1": "8bbd1e2d34e7c0e5f7ef2c84dfecf762e87d9a48",
+      "sha256": "4a87493f9abe117079e374292b516196ff46a74ad07b310f8921ae7b478fa3dd",
+      "bytes": 26214400
+    },
+    {
+      "path": "VBx/models/ResNet101_16kHz/nnet/raw_81.pth.zip.partad",
+      "git_blob_sha1": "dc199bfa257e081eea92e3a9b458436be9c05e8a",
+      "sha256": "618e33d755fab770e3fae2223bc70da40a49b85670f445285290ccffa45b1c31",
+      "bytes": 26214400
+    },
+    {
+      "path": "VBx/models/ResNet101_16kHz/nnet/raw_81.pth.zip.partae",
+      "git_blob_sha1": "bf1599ff1e1a0399be1275b2e6dd0b50379d7dd3",
+      "sha256": "92bddf6cc0d5f80ac028fa63db8749a99c7e1ec2f90ab88fe48a85b6361102ef",
+      "bytes": 21165076
+    },
+    {
+      "path": "VBx/models/ResNet101_16kHz/plda",
+      "git_blob_sha1": "11022f41b24b7a4428fd89e649b630b28d50fa5d",
+      "sha256": "3493bca737adcd751ce636690cf4c642a6bcb002f4670d1ef5a791118d84fd28",
+      "bytes": 133166
+    },
+    {
+      "path": "VBx/models/ResNet101_16kHz/transform.h5",
+      "git_blob_sha1": "292a40336eed9d19b0f2645bc0206bb86c66de75",
+      "sha256": "8603dfbc4f51eefab985db6a74e6983b42dcd9eaa4bb0d78f6faa24d4c9443c4",
+      "bytes": 267264
+    },
+    {
+      "path": "VBx/models/resnet.py",
+      "git_blob_sha1": "3e2e6a8e43d315af581125fc3cb4dc17b915f7a7",
+      "sha256": "5178c0e6af76a990aa8dd1308ab5d8ca2397350d757f57e16590c6c416612f31",
+      "bytes": 6065
+    },
+    {
+      "path": "VBx/predict.py",
+      "git_blob_sha1": "74dd559181617c3928b17b29a1626bba72e23c48",
+      "sha256": "decc00f5e836c66063f17c8ae633fa94d219fd05397166795cf3188b5c705e1d",
+      "bytes": 9872
+    },
+    {
+      "path": "VBx/vbhmm.py",
+      "git_blob_sha1": "380ce3e049c0d4992a3ca6ce360ccf6ab93f3d1b",
+      "sha256": "7870cbd7760068b106a18c52c465ed5f79ab44f6ae203d908c155cf2e8225266",
+      "bytes": 8796
+    },
+    {
+      "path": "requirements.txt",
+      "git_blob_sha1": "a9c57c2b1df65fbf47d6f16806a55adf90946625",
+      "sha256": "bde41035b1f658424c2200090659801e4a01435da1e72a773d03736db9821222",
+      "bytes": 104
+    },
+    {
+      "path": "run_example.sh",
+      "git_blob_sha1": "084105d3fdd4f85259a4ab279387e06d0047ba6f",
+      "sha256": "068f20bee143241d4bdec62c3b6bb283264f4a4b19ef8814bbe8a86273ba9066",
+      "bytes": 1361
+    }
+  ],
+  "extracted_checkpoint_sha256": "434f6b2ce446b8e701b4c63e6479e750bd18e56c98cda31a1113616e753d93c4"
+}

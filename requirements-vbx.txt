@@ -1,0 +1,6 @@
+onnxruntime==1.16.3
+h5py==3.10.0
+kaldi-io==0.9.8
+coloredlogs==15.0.1
+humanfriendly==10.0
+flatbuffers==23.5.26

@@ -1,0 +1,11 @@
+{
+  "sessions": [
+    {
+      "id": "example-office-01",
+      "condition": "office",
+      "audio": "audio/example-office-01.wav",
+      "reference_rttm": "references/example-office-01.rttm",
+      "reference_roles": {"person_a": "interviewer", "person_b": "candidate"}
+    }
+  ]
+}

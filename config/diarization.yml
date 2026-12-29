@@ -1,0 +1,15 @@
+# Speaker diarization configuration.
+pyannote:
+  pipeline_model: pyannote/speaker-diarization-3.1
+  version: 3.1.1
+  num_speakers: null # Estimate automatically unless the caller provides a count.
+  sample_rate_hz: 16000
+
+transverse_clustering:
+  num_clusters: null # Use the requested count or pyannote's estimated count.
+  min_seed_duration_sec: 1.0
+  distance_metric: cosine
+  centroid_weighting: duration
+  max_iterations: 10
+  convergence: assignments_unchanged
+  overlap_policy: constrained_local_track_assignment_and_shared_frame_count

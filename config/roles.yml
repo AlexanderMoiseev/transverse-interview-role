@@ -1,0 +1,19 @@
+baseline:
+  method: first_speaker
+  interviewer: earliest_speaker
+  candidate: other_speaker
+
+# The weighted structural model uses six turn-taking statistics.
+# Enable it by supplying a calibrated weight profile.
+advanced:
+  enabled: false
+  short_turn_threshold_sec: 3.0
+  weights_source: caller_supplied
+  weights: null
+  expected_interviewer_direction:
+    speech_share: lower
+    turn_count: higher
+    median_turn_duration: lower
+    short_turn_ratio: higher
+    mean_reaction_time: lower
+    first_turn_position: lower

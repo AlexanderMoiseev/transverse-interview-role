@@ -1,0 +1,5 @@
+# Optional semantic role attribution; Python 3.10.13.
+-c requirements.lock.txt
+transformers==4.36.2
+tokenizers==0.15.0
+safetensors==0.4.1

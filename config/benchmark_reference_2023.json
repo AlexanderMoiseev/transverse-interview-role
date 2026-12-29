@@ -1,0 +1,12 @@
+{
+  "source": "Reported results from the retained metrics log for the 2023 experiment on 80 interview recordings. The original recordings are no longer available.",
+  "reference_sessions": 80,
+  "pooled_percent": {
+    "A": {"der": 11.523, "false_alarm": 2.822, "missed_detection": 6.240, "speaker_confusion": 2.461, "conditional_role_accuracy": 85.224, "role_macro_f1": 85.0},
+    "B": {"der": 11.697, "false_alarm": 2.224, "missed_detection": 6.488, "speaker_confusion": 2.985, "conditional_role_accuracy": 85.058, "role_macro_f1": 85.0},
+    "C": {"der": 10.618, "false_alarm": 2.822, "missed_detection": 6.240, "speaker_confusion": 1.556, "conditional_role_accuracy": 86.143, "role_macro_f1": 86.25},
+    "D": {"der": 10.618, "false_alarm": 2.822, "missed_detection": 6.240, "speaker_confusion": 1.556, "conditional_role_accuracy": 92.697, "role_macro_f1": 92.5}
+  },
+  "transverse_confusion_by_condition_percent": {"office": 1.016, "cafe": 2.141, "street": 1.576},
+  "desired_confusion_file_counts": {"better": 70, "near_equal": 4, "worse": 6}
+}
